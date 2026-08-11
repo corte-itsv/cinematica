@@ -1,11 +1,7 @@
-from fisica.cinematica import tiro_oblicuo
+import fisica
+from fisica.graficos import graficar_tiro_oblicuo
+from fisica.graficos import animar_tiro_oblicuo
 
+resultado = fisica.cinematica.tiro_oblicuo(10, 10, 10, 50)
 
-resultado = tiro_oblicuo(
-    velocidad_inicial=20,
-    angulo=45,
-    altura_inicial=0,
-    divisiones=10,
-)
-
-print(resultado)
+animar_tiro_oblicuo(resultado)

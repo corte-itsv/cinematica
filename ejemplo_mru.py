@@ -1,11 +1,11 @@
+import fisica
+from fisica.graficos import graficar_mru_mruv
 
-from fisica.cinematica import mru
-
-resultado = mru(
-    posicion_inicial=0,
-    velocidad=5,
-    tiempo_final=10,
+resultado = fisica.cinematica.mru(
+    posicion_inicial=5.0,
+    velocidad=5.0,
+    tiempo_final=5.0,
     divisiones=5,
 )
-
 print(resultado)
+graficar_mru_mruv(resultado)
